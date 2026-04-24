@@ -1,0 +1,39 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #1A1008;
+  --foreground: #FFFFFF;
+  --card: #221510;
+  --card-foreground: #FFFFFF;
+  --popover: #221510;
+  --popover-foreground: #FFFFFF;
+  --primary: #B8963E;
+  --primary-foreground: #1A1008;
+  --secondary: #221510;
+  --secondary-foreground: #FFFFFF;
+  --muted: #2E1C0E;
+  --muted-foreground: #CFCFCF;
+  --accent: #B8963E;
+  --accent-foreground: #1A1008;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(184, 150, 62, 0.15);
+  --input: transparent;
+  --input-background: #221510;
+  --switch-background: #2E1C0E;
+  --font-weight-medium: 600;
+  --font-weight-normal: 400;
+  --ring: #B8963E;
+  --radius: 0.5rem;
+
+  /* Brand colors */
+  --brand-dark: #1A1008;
+  --brand-darker: #120D05;
+  --brand-mid: #221510;
+  --brand-warm: #2E1C0E;
+  --brand-gold: #B8963E;
+  --brand-gold-hover: #a07830;
+  --brand-white: #FFFFFF;
+  --brand-gray: #CFCFCF;
+}
